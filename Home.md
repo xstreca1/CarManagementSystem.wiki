@@ -1,7 +1,8 @@
 Welcome to the CarManagmentSystem wiki!
 
 # Team members:
-Jozef Puchly
-Jakub Romanovsky
-Martin Strecansky
-Petr Potucek
+
+*Jozef Puchly
+*Jakub Romanovsky
+*Martin Strecansky
+*Petr Potucek
