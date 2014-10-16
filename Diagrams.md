@@ -1,0 +1,1 @@
+Class diagram ![class diagram ](http://www.imagehosting.cz/images/class.jpg)
