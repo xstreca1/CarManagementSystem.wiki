@@ -1,12 +1,3 @@
-
-
-Welcome to the CarParkManager wiki!
-
-Team members:
-Jozef Puchly
-Jakub Romanovsky
-Martin Strecansky
-Petr Potucek
 Application description and goals:
 
 Application for vehicle managment of imaginary business company. It provides information about every car available in company car park:
