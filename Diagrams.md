@@ -1,4 +1,4 @@
-Class diagram ![class diagram ](http://www.imghosting.cz/images/78class.jpg)
+Class diagram ![class diagram ](http://www.imghosting.cz/view-60Class_Diagram.jpg)
 
 Use Case diagram
 
