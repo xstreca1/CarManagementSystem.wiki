@@ -1,4 +1,4 @@
-Class diagram ![http://s9.postimg.org/ukmobqziz/Class_Diagram.jpg)
+Class diagram !(http://postimg.org/image/ukmobqziz/)
 
 Use Case diagram
 
