@@ -54,6 +54,7 @@ Administrator:
     * Is able to return cars
     * Is able to manage vehicles (add new, delete, edit...)
     * Is able to manage service controls (assign controls to car and perform controlls)
+    * Is able to display all service checks - they are sorted according to date of next planned check
     * Is able to display travel statistics of every empoyee
     * Is able to display complete travel statistics (table of all leases)
 
