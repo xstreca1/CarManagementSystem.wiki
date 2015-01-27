@@ -20,7 +20,7 @@ For every car, there is possibility to assign several types of service checks (E
     * Last performance
     * Next Performance
     * Decription
-    * Car, to which is this controll assigned
+    * Car, to which is this control assigned
 
 It is not possible to lease car if it is already leased. Also, When cars mileage reaches level of 200000 km, it is not availible for lease no more.
 
